@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frésco Waves Entertainment</title>
+<meta name="description" content="Event rentals, music and video production in Jamaica. Bounce houses, party machines, tables and chairs, music videos, open mic sessions and cover art. Order on WhatsApp.">
+<meta property="og:title" content="Frésco Waves Entertainment">
+<meta property="og:description" content="Event rentals, music and video production in Jamaica.">
+<meta name="theme-color" content="#1746b0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231746b0'/%3E%3Cpath d='M12 68C28 66 36 54 43 42 49 31 60 27 72 32 62 34 58 40 60 48c3 12 14 18 30 20' fill='none' stroke='%23fff' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Frésco Waves Entertainment","alternateName":"Frésco Event & Party Rentals","description":"Event rentals, music and video production in Jamaica","telephone":"+1-876-897-4001","sameAs":["https://www.youtube.com/@yoFréscoDem","https://www.instagram.com/frescowaves/","https://www.instagram.com/fresco_partyeventrentals/","https://www.tiktok.com/@frescowaves"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fff;
+  --ink:#10264f;
+  --soft:#475a7d;
+  --line:#c8d7f0;
+  --pale:#edf4fe;
+  --field:#fff;
+  --sea:#1746b0;
+  --act:#1746b0;
+  --onact:#fff;
+  --sun:#ffc93c;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;font-stretch:115%;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.015em}
+h3{font-size:20px;line-height:1.25}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+svg{display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2f9cc0;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(64px,8vw,112px)}
+.lead{color:var(--soft);max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:0;border-radius:8px;background:var(--act);color:var(--onact);font-weight:600;text-decoration:none;cursor:pointer;transition:opacity .15s}
+.btn:hover{opacity:.86}
+.btn.plain{background:none;box-shadow:inset 0 0 0 1px currentColor;color:inherit}
+.sea{background:var(--sea);color:#fff;--soft:#dfe8fc;--line:#7f9ce0;--act:var(--sun);--onact:#10264f}
+.sea :focus-visible{outline-color:var(--sun)}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;min-height:44px;text-decoration:none;font-weight:700;font-stretch:120%;font-size:20px;white-space:nowrap}
+.logo svg{width:44px;height:32px}
+header nav{display:flex;gap:28px}
+header nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+header nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:8px 20px}
+
+.hero{overflow:hidden;background:var(--pale)}
+.hero .wrap{padding-top:clamp(48px,7vw,88px)}
+.hero h1{max-width:15em}
+.hero p{font-size:19px;color:var(--soft);margin-top:20px;max-width:52ch}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ring{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;text-underline-offset:5px}
+.arm{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.arm svg{width:64px;height:64px;padding:6px;border-radius:50%;background:var(--sea);flex:none}
+.arm b{display:block;font-weight:600}
+.arm a{display:inline-flex;align-items:center;min-height:44px;margin-block:-8px;color:var(--soft);text-underline-offset:4px}
+.moments{border-bottom:1px solid var(--line)}
+.moments .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-block:14px}
+.moments b{font-weight:600;margin-right:auto}
+.moments a{display:flex;align-items:center;min-height:44px;color:var(--act);font-weight:500;text-underline-offset:5px}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.videos a{text-decoration:none;font-weight:500}
+.videos .shot,.videos iframe{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;overflow:hidden;margin-bottom:10px;background:#10264f}
+.videos img{width:100%;height:100%;object-fit:cover;display:block}
+.videos .shot svg{position:absolute;left:14px;bottom:14px;width:48px}
+.faq{display:grid;grid-template-columns:1fr 1.7fr;gap:32px 64px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{min-height:60px;padding:16px 0;font-weight:600;font-size:18px;cursor:pointer}
+details p{padding:0 0 20px;color:var(--soft);max-width:62ch}
+.hero .show{width:100%;height:clamp(300px,31vw,480px);margin-top:16px}
+
+.bundles{display:grid;grid-template-columns:1fr 1.15fr 1.45fr;gap:28px;margin-top:40px}
+.bundle{display:flex;flex-direction:column}
+.stage{border-radius:12px;height:250px;overflow:hidden;display:flex;align-items:flex-end;background:linear-gradient(var(--c) 78%,color-mix(in srgb,var(--c) 82%,#10264f) 0)}
+.stage svg{height:215px;width:100%;margin-bottom:14px}
+.bundle h3{margin-top:20px}
+.price{font-size:32px;font-weight:600;font-stretch:112%;line-height:1.2;margin-top:4px;font-variant-numeric:tabular-nums}
+.bundle ul{margin:12px 0 22px;padding:0;list-style:none;color:var(--soft)}
+.bundle li{padding:7px 0;border-top:1px solid var(--line)}
+.bundle .ctl{margin-top:auto}
+.note{margin-top:28px;color:var(--soft)}
+
+.ctl .btn{width:100%;min-height:46px;padding:8px 16px}
+.step{display:grid;grid-template-columns:46px 1fr 46px;height:46px;border-radius:8px;box-shadow:inset 0 0 0 1px currentColor}
+.step button{border:0;background:none;font-size:22px;line-height:1;cursor:pointer}
+.step input{border:0;background:none;text-align:center;font-weight:600;width:100%;appearance:textfield;-moz-appearance:textfield}
+.step input::-webkit-inner-spin-button{appearance:none}
+.step :focus-visible{outline-offset:-4px}
+
+.pieces{background:var(--pale)}
+.groups{columns:2;column-gap:64px;margin-top:20px}
+.group{break-inside:avoid;padding-top:28px}
+.group h3{padding-bottom:12px}
+.row{display:grid;grid-template-columns:76px 1fr 150px;gap:18px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.row .pic{width:76px;height:64px;border-radius:8px;background:#c3d8f8;display:grid;place-items:center;padding:6px}
+.row .pic svg{width:100%;height:52px}
+.row b{display:block;font-weight:600;line-height:1.3}
+.row span{color:var(--soft);font-size:15px}
+
+.media .top{display:grid;grid-template-columns:1.2fr 1fr;gap:40px 64px;align-items:end}
+.media .top .btn{justify-self:end}
+.jobs{margin-top:40px}
+.job{display:grid;grid-template-columns:1.2fr 1.2fr 220px 170px;gap:28px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job p{color:var(--soft)}
+.job h3{font-size:23px}
+.plus{color:var(--soft)}
+.ask{display:flex;align-items:center;justify-content:center;min-height:48px;color:var(--act);text-underline-offset:5px}
+.job .price{margin:0;color:inherit;font-size:26px;text-align:right}
+
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;margin-top:36px;align-items:start}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form .full{grid-column:1/-1}
+label,legend{display:block;font-weight:500;margin-bottom:6px;padding:0}
+label i{font-style:normal;font-weight:400;color:var(--soft)}
+input.f,select,textarea{width:100%;min-height:50px;padding:10px 14px;border:1px solid var(--soft);border-radius:8px;background:var(--field)}
+textarea{min-height:100px;resize:vertical;display:block}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+fieldset legend{grid-column:1/-1}
+.pick{display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;margin:0;border:1px solid var(--soft);border-radius:8px;background:var(--field);cursor:pointer}
+.pick:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.pick input{width:20px;height:20px;accent-color:#1746b0;margin:0;flex:none}
+.ticket{border-radius:12px;padding:28px;position:sticky;top:92px}
+.ticket ul{list-style:none;margin:16px 0 0;padding:0}
+.ticket li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:6px 0}
+.ticket li span:nth-child(2){font-variant-numeric:tabular-nums;color:var(--soft)}
+.ticket li button{width:44px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--soft)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid #fff;margin-top:4px;padding-top:16px}
+.sum b{font-size:25px;font-weight:600;font-stretch:112%;text-align:right;font-variant-numeric:tabular-nums}
+.small{font-size:15px;color:var(--soft);margin-top:8px}
+.err{color:#b3261e;font-weight:500}
+
+footer{padding-block:56px 110px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h2{font-size:17px;letter-spacing:0;margin-bottom:8px}
+footer a{display:flex;align-items:center;min-height:44px;width:fit-content;color:#dfe8fc;text-underline-offset:4px}
+footer .tel{font-size:clamp(26px,3vw,36px);font-weight:600;font-stretch:115%;color:#fff;text-decoration:none}
+
+.bar{position:fixed;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);width:min(520px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 20px;border-radius:12px;border:1px solid #7f9ce0;font-weight:600;box-shadow:0 6px 24px rgb(16 38 79/.3)}
+.bar .btn{min-height:46px;padding:8px 18px;flex:none}
+dialog{width:min(560px,100% - 24px);max-height:calc(100dvh - 24px);border:0;border-radius:14px;padding:28px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(16 38 79/.6)}
+dialog h2{font-size:28px}
+dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:var(--pale);border-radius:8px;padding:16px;margin:18px 0;max-height:38vh;overflow:auto}
+dialog .acts{display:grid;gap:10px;margin-top:18px}
+dialog .btn{width:100%}
+.wa{background:#0b7a43;color:#fff}
+
+@media(max-width:960px){
+  header nav{display:none}
+  .bundles,.cols,.media .top{grid-template-columns:1fr}
+  .media .top .btn{justify-self:start}
+  .faq{grid-template-columns:1fr}
+  .groups{columns:1}
+  .ticket{position:static;order:-1}
+  .job{grid-template-columns:1fr auto;gap:6px 20px}
+  .job p:not(.price){grid-column:1;grid-row:2}
+  .job .price{grid-column:2;grid-row:1}
+  .job .ctl{grid-column:1/-1;margin-top:10px}
+}
+@media(max-width:600px){
+  .logo{font-size:17px}.logo svg{width:36px}
+  .videos{grid-template-columns:1fr}
+  .moments b{width:100%}
+  .hero .show{height:auto;margin-top:32px}
+  form,fieldset,footer .wrap{grid-template-columns:1fr}
+  .hero .acts .btn{flex:1 1 100%}
+  .row{grid-template-columns:60px 1fr 116px;gap:12px}
+  .row .pic{width:60px;height:56px}.row .pic svg{height:44px}
+  .row .btn{padding:8px}
+  .ticket{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Drawings, reused across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <pattern id="net" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0L12 12M12 0L0 12" stroke="#fff" stroke-width="1" opacity=".35"/></pattern>
+  <pattern id="corn" width="26" height="22" patternUnits="userSpaceOnUse"><rect width="26" height="22" fill="#f6c94c"/><g fill="#fff6d8"><circle cx="6" cy="6" r="6"/><circle cx="19" cy="5" r="6.500"/><circle cx="12" cy="15" r="6.500"/><circle cx="25" cy="16" r="5"/><circle cx="0" cy="17" r="5"/></g><g fill="#efb52f"><circle cx="8" cy="8" r="1.600"/><circle cx="20" cy="8" r="1.600"/><circle cx="13" cy="17" r="1.600"/></g></pattern>
+
+  <g id="balloon"><path d="M0 46q-7 26 2 48t-3 40" fill="none" stroke="currentColor" stroke-width="2" opacity=".8"/><path d="M0 40l-6 10h12z" fill="currentColor"/><path d="M0-42C24-42 34-24 34-6 34 18 14 42 0 42S-34 18-34-6C-34-24-24-42 0-42Z" fill="currentColor"/><ellipse cx="10" cy="-16" rx="13" ry="16" fill="#fff" opacity=".55"/><ellipse cx="-17" cy="-18" rx="5" ry="7" fill="#fff" opacity=".45"/></g>
+
+  <symbol id="logo" viewBox="0 0 100 100"><path d="M22 38a38 38 0 1 0 60 4" fill="none" stroke="#c9e8ef" stroke-width="5" stroke-linecap="round"/><g fill="none" stroke-width="2"><path d="M34 50q4 18 4 32" stroke="#e5301b"/><path d="M50 62v24" stroke="#8cc63f"/><path d="M66 44q-4 22-3 38" stroke="#3cb8dd"/></g><ellipse cx="33" cy="32" rx="18" ry="20" fill="#e5301b"/><ellipse cx="67" cy="25" rx="18" ry="22" fill="#3cb8dd"/><ellipse cx="50" cy="48" rx="12" ry="15" fill="#8cc63f"/><g fill="#fff" opacity=".55"><ellipse cx="39" cy="28" rx="7" ry="9"/><ellipse cx="73" cy="20" rx="7" ry="10"/><ellipse cx="53" cy="45" rx="5" ry="7"/></g></symbol>
+
+  <symbol id="house" viewBox="0 0 420 350">
+    <ellipse cx="210" cy="332" rx="205" ry="14" opacity=".18"/>
+    <rect x="70" y="120" width="280" height="150" fill="#1f5fb4"/>
+    <rect x="96" y="140" width="66" height="100" rx="8" fill="#ffc93c"/><rect x="258" y="140" width="66" height="100" rx="8" fill="#ffc93c"/>
+    <rect x="106" y="150" width="46" height="80" rx="5" fill="#17405f"/><rect x="268" y="150" width="46" height="80" rx="5" fill="#17405f"/>
+    <rect x="172" y="140" width="76" height="130" fill="#17405f"/>
+    <rect x="106" y="150" width="208" height="110" fill="url(#net)"/>
+    <g fill="#ffc93c"><rect x="96" y="66" width="38" height="50" rx="12"/><rect x="191" y="66" width="38" height="50" rx="12"/><rect x="286" y="66" width="38" height="50" rx="12"/></g>
+    <g fill="#e5301b"><rect x="143" y="72" width="38" height="44" rx="12"/><rect x="239" y="72" width="38" height="44" rx="12"/></g>
+    <rect x="60" y="98" width="300" height="44" rx="22" fill="#2f7fd8"/><rect x="84" y="105" width="250" height="8" rx="4" fill="#fff" opacity=".4"/>
+    <rect x="60" y="238" width="300" height="34" rx="17" fill="#ffc93c"/>
+    <g id="tw"><rect x="24" y="222" width="74" height="60" rx="22" fill="#e5301b"/><rect x="24" y="168" width="74" height="62" rx="22" fill="#ffc93c"/><rect x="24" y="112" width="74" height="64" rx="22" fill="#e5301b"/><path d="M61 26c5 0 46 76 46 84 0 14-92 14-92 0 0-8 41-84 46-84Z" fill="#2f7fd8"/><path d="M61 30V6" stroke="#10264f" stroke-width="3"/><path d="M62 6l24 8-24 9z" fill="#8cc63f"/><rect x="34" y="124" width="9" height="40" rx="4.500" fill="#fff" opacity=".45"/><rect x="34" y="180" width="9" height="38" rx="4.500" fill="#fff" opacity=".55"/><rect x="34" y="234" width="9" height="34" rx="4.500" fill="#fff" opacity=".45"/><path d="M50 52L30 94" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".4"/></g>
+    <use href="#tw" x="298"/>
+    <rect x="12" y="264" width="396" height="66" rx="32" fill="#2f7fd8"/><rect x="40" y="274" width="340" height="9" rx="4.500" fill="#fff" opacity=".4"/>
+    <path d="M150 262h120l22 72H128z" fill="#ffc93c"/><g stroke="#e29d17" stroke-width="4" stroke-linecap="round"><path d="M146 282h128M139 304h142"/></g>
+    <rect x="120" y="318" width="180" height="22" rx="11" fill="#e5301b"/>
+  </symbol>
+
+  <symbol id="castle" viewBox="0 0 360 330">
+    <ellipse cx="180" cy="314" rx="172" ry="12" opacity=".2"/>
+    <g fill="#a87bd6"><rect x="84" y="100" width="30" height="150" rx="12"/><rect x="246" y="100" width="30" height="150" rx="12"/><rect x="90" y="96" width="180" height="24" rx="12"/></g>
+    <g fill="#b98be3"><rect x="84" y="156" width="192" height="30" rx="14"/><rect x="84" y="182" width="192" height="30" rx="14"/><rect x="84" y="208" width="192" height="34" rx="14"/></g>
+    <path d="M84 236h192l30 40H54z" fill="#d9bdf5"/><g stroke="#b98be3" stroke-width="4"><path d="M124 238l-14 36M160 238l-6 36M200 238l6 36M236 238l14 36"/></g>
+    <rect x="60" y="62" width="240" height="36" rx="18" fill="#c79bf0"/><rect x="86" y="69" width="188" height="7" rx="3.500" fill="#fff" opacity=".5"/>
+    <g id="pt"><rect x="28" y="96" width="50" height="184" rx="20" fill="#c79bf0"/><rect x="20" y="54" width="66" height="56" rx="20" fill="#cfa6f5"/><path d="M53 4c5 0 34 48 34 56 0 11-68 11-68 0 0-8 29-56 34-56Z" fill="#b98be3"/><rect x="36" y="118" width="8" height="140" rx="4" fill="#fff" opacity=".45"/><path d="M46 28L32 50" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".45"/></g>
+    <use href="#pt" x="254"/>
+    <rect x="8" y="262" width="344" height="52" rx="25" fill="#c79bf0"/><rect x="34" y="270" width="290" height="8" rx="4" fill="#fff" opacity=".5"/>
+  </symbol>
+
+  <symbol id="slide" viewBox="0 0 380 310">
+    <ellipse cx="190" cy="294" rx="184" ry="12" opacity=".2"/>
+    <path d="M22 286V82q0-46 48-46h54v250z" fill="#8f9ba0"/>
+    <g><circle cx="48" cy="90" r="9" fill="#e5301b"/><circle cx="88" cy="112" r="9" fill="#ffc93c"/><circle cx="50" cy="150" r="9" fill="#8cc63f"/><circle cx="90" cy="176" r="9" fill="#e5301b"/><circle cx="50" cy="210" r="9" fill="#ffc93c"/><circle cx="88" cy="238" r="9" fill="#8cc63f"/></g>
+    <rect x="60" y="14" width="120" height="40" rx="20" fill="#ffc93c"/><rect x="66" y="40" width="28" height="58" rx="14" fill="#2f7fd8"/><rect x="150" y="40" width="28" height="58" rx="14" fill="#2f7fd8"/>
+    <path d="M124 88h50c60 0 60 160 150 172v26H124z" fill="#2f7fd8"/>
+    <path d="M124 108h40c56 4 66 146 150 160" fill="none" stroke="#8fdaf1" stroke-width="22"/>
+    <path d="M124 84h52c64 0 64 158 148 170" fill="none" stroke="#ffc93c" stroke-width="18" stroke-linecap="round"/>
+    <rect x="252" y="252" width="122" height="42" rx="21" fill="#e5301b"/><path d="M272 256q10-12 20 0t20 0 20 0 20 0" fill="none" stroke="#dff4fa" stroke-width="8" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="popcorn" viewBox="0 0 170 250">
+    <ellipse cx="85" cy="241" rx="80" ry="8" opacity=".2"/>
+    <rect x="24" y="52" width="122" height="132" fill="#dff4fa"/>
+    <path d="M62 52h46v10c0 16-8 24-23 24s-23-8-23-24z" fill="#a9b6ba"/><path d="M104 66l22 16" stroke="#7c8a8f" stroke-width="5"/>
+    <path d="M26 184V142q14-20 34-14 16-20 40-6 26-6 44 22v40z" fill="url(#corn)"/>
+    <path d="M36 60v112" stroke="#fff" stroke-width="7" opacity=".8"/>
+    <g fill="#ffc93c"><rect x="18" y="48" width="8" height="142"/><rect x="144" y="48" width="8" height="142"/></g>
+    <path d="M10 52L22 10h126l12 42z" fill="#e5301b"/><text x="85" y="39" font-family="Rubik,sans-serif" font-weight="800" font-size="21" text-anchor="middle" fill="#fff" textLength="104">POPCORN</text>
+    <rect x="10" y="182" width="150" height="58" rx="8" fill="#e5301b"/><rect x="22" y="192" width="126" height="6" rx="3" fill="#ffc93c"/><circle cx="85" cy="218" r="10" fill="#ffc93c"/><rect x="24" y="212" width="36" height="12" rx="4" fill="#9c1b0c"/>
+  </symbol>
+
+  <symbol id="snow" viewBox="0 0 190 250">
+    <ellipse cx="95" cy="241" rx="90" ry="8" opacity=".2"/>
+    <rect x="24" y="52" width="122" height="132" fill="#e8f7fb"/><path d="M26 184v-46q20-26 46-14 28-24 72 16v44z" fill="#fff"/><path d="M30 172q30-22 58-6t54-8" fill="none" stroke="#bfe6f2" stroke-width="5"/>
+    <g fill="#c4d0d4"><rect x="18" y="48" width="8" height="142"/><rect x="144" y="48" width="8" height="142"/></g>
+    <rect x="10" y="10" width="150" height="44" rx="8" fill="#1f5fb4"/><text x="85" y="39" font-family="Rubik,sans-serif" font-weight="800" font-size="19" text-anchor="middle" fill="#fff" textLength="122">SNOW CONES</text>
+    <rect x="10" y="182" width="150" height="58" rx="8" fill="#1f5fb4"/>
+    <g id="cone"><path d="M66 190h44l-9 50H75z" fill="#fff"/><path d="M66 190h44l-2 10H68z" fill="#cfdbdf"/><path d="M64 190a24 26 0 0 1 48 0z" fill="#e5301b"/><path d="M74 182q4-10 12-12" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/></g>
+    <path d="M124 190h44l-9 50h-26z" fill="#fff"/><path d="M124 190h44l-2 10h-40z" fill="#cfdbdf"/><path d="M122 190a24 26 0 0 1 48 0z" fill="#ffc93c"/><path d="M132 182q4-10 12-12" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/>
+  </symbol>
+
+  <symbol id="candy" viewBox="0 0 210 250">
+    <ellipse cx="105" cy="241" rx="78" ry="8" opacity=".2"/>
+    <g fill="#ff9ccb"><circle cx="58" cy="76" r="26"/><circle cx="90" cy="54" r="34"/><circle cx="128" cy="58" r="32"/><circle cx="156" cy="80" r="24"/><rect x="40" y="70" width="134" height="36"/></g>
+    <g fill="#ffc4e0"><circle cx="84" cy="44" r="16"/><circle cx="124" cy="48" r="14"/><circle cx="58" cy="70" r="11"/></g>
+    <path d="M10 92h190l-20 52q-4 8-14 8H44q-10 0-14-8z" fill="#b4c1c6"/><path d="M6 88h198v12H6z" fill="#dfe8eb"/><path d="M34 108l12 34" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+    <rect x="42" y="152" width="126" height="86" rx="10" fill="#2f9fd0"/><rect x="54" y="206" width="102" height="22" rx="4" fill="#cfdbdf"/><circle cx="105" cy="180" r="14" fill="#10264f"/><path d="M105 180l6-9" stroke="#fff" stroke-width="3"/><rect x="62" y="172" width="20" height="16" rx="3" fill="#fff"/><rect x="132" y="170" width="16" height="20" rx="3" fill="#e5301b"/>
+  </symbol>
+
+  <symbol id="table" viewBox="0 0 280 140">
+    <ellipse cx="140" cy="132" rx="130" ry="6" opacity=".2"/>
+    <g fill="none" stroke="#5b6b71" stroke-width="6" stroke-linecap="round"><path d="M48 32L34 130M66 32l14 98M40 92h34M214 32l-14 98M232 32l14 98M206 92h34"/></g>
+    <rect x="8" y="14" width="264" height="22" rx="8" fill="#fff"/><rect x="8" y="28" width="264" height="8" rx="4" fill="#c4d0d4"/>
+  </symbol>
+
+  <symbol id="chair" viewBox="0 0 110 160">
+    <ellipse cx="55" cy="153" rx="50" ry="5" opacity=".2"/>
+    <g fill="none" stroke="#7d95a1" stroke-width="7" stroke-linecap="round"><path d="M24 14l18 76 40 60M86 80L28 150"/><path d="M44 120h32"/></g>
+    <rect x="16" y="8" width="62" height="42" rx="10" fill="#fff" stroke="#7d95a1" stroke-width="3" transform="rotate(-3 47 29)"/><rect x="22" y="78" width="74" height="16" rx="8" fill="#fff" stroke="#7d95a1" stroke-width="3"/><rect x="24" y="88" width="70" height="6" rx="3" fill="#c4d0d4"/>
+  </symbol>
+
+  <symbol id="decor" viewBox="0 0 260 250">
+    <g transform="translate(70 90)" color="#e5301b"><use href="#balloon"/></g><g transform="translate(190 84)" color="#1f5fb4"><use href="#balloon"/></g><g transform="translate(130 56)" color="#8cc63f"><use href="#balloon"/></g><g transform="translate(108 116)" color="#ffc93c"><use href="#balloon"/></g><g transform="translate(158 120)" color="#ff9ccb"><use href="#balloon"/></g>
+    <rect x="84" y="206" width="92" height="42" rx="6" fill="#10264f"/><path d="M130 206v42" stroke="#ffc93c" stroke-width="10"/><path d="M130 206q-26-22-30-6t30 6q26-22 30-6t-30 6z" fill="#ffc93c"/>
+  </symbol>
+
+  <symbol id="face" viewBox="0 0 220 230">
+    <path d="M36 230q6-36 74-36t74 36z" fill="#2f7fd8"/><rect x="90" y="170" width="40" height="40" fill="#7a4a2c"/>
+    <circle cx="110" cy="50" r="46" fill="#1d1412"/><circle cx="56" cy="78" r="28" fill="#1d1412"/><circle cx="164" cy="78" r="28" fill="#1d1412"/><circle cx="76" cy="50" r="30" fill="#1d1412"/><circle cx="144" cy="50" r="30" fill="#1d1412"/>
+    <ellipse cx="110" cy="122" rx="62" ry="70" fill="#8f5836"/><ellipse cx="46" cy="126" rx="10" ry="15" fill="#8f5836"/><ellipse cx="174" cy="126" rx="10" ry="15" fill="#8f5836"/>
+    <g fill="#3cb8dd"><path d="M106 112C92 72 52 74 54 100c1 18 30 22 52 14z"/><path d="M114 112c14-40 54-38 52-12-1 18-30 22-52 14z"/></g><g fill="#ffc93c"><path d="M104 118c-20 4-38 10-32 24 6 12 28 2 34-22z"/><path d="M116 118c20 4 38 10 32 24-6 12-28 2-34-22z"/></g>
+    <g fill="#fff"><circle cx="66" cy="92" r="4"/><circle cx="154" cy="92" r="4"/><circle cx="80" cy="136" r="3"/><circle cx="140" cy="136" r="3"/></g>
+    <ellipse cx="84" cy="108" rx="9" ry="10" fill="#fff"/><ellipse cx="136" cy="108" rx="9" ry="10" fill="#fff"/><circle cx="85" cy="109" r="6" fill="#1d1412"/><circle cx="135" cy="109" r="6" fill="#1d1412"/>
+    <path d="M110 86v44" stroke="#1d1412" stroke-width="6" stroke-linecap="round"/><path d="M88 156q22 24 44 0z" fill="#fff"/>
+  </symbol>
+
+  <symbol id="backdrop" viewBox="0 0 300 240">
+    <ellipse cx="150" cy="232" rx="140" ry="7" opacity=".2"/>
+    <path d="M60 230V110a90 90 0 0 1 180 0v120z" fill="#fff"/><path d="M76 230V112a74 74 0 0 1 148 0v118z" fill="#ffd9ea"/>
+    <text x="150" y="112" font-family="Rubik,sans-serif" font-weight="800" font-size="27" text-anchor="middle" fill="#d62a16">Happy</text><text x="150" y="142" font-family="Rubik,sans-serif" font-weight="800" font-size="27" text-anchor="middle" fill="#d62a16">Birthday</text>
+    <g><circle cx="58" cy="214" r="20" fill="#e5301b"/><circle cx="46" cy="180" r="18" fill="#ffc93c"/><circle cx="66" cy="152" r="17" fill="#3cb8dd"/><circle cx="44" cy="124" r="19" fill="#ff9ccb"/><circle cx="62" cy="90" r="20" fill="#8cc63f"/><circle cx="82" cy="58" r="18" fill="#e5301b"/><circle cx="110" cy="34" r="20" fill="#ffc93c"/><circle cx="146" cy="24" r="18" fill="#3cb8dd"/><circle cx="180" cy="28" r="16" fill="#ff9ccb"/><circle cx="208" cy="44" r="17" fill="#8cc63f"/><circle cx="230" cy="68" r="14" fill="#e5301b"/></g>
+    <g fill="#fff" opacity=".5"><circle cx="52" cy="206" r="5"/><circle cx="40" cy="173" r="5"/><circle cx="38" cy="116" r="5"/><circle cx="55" cy="82" r="5"/><circle cx="76" cy="51" r="5"/><circle cx="103" cy="26" r="5"/><circle cx="140" cy="17" r="5"/><circle cx="202" cy="37" r="4"/></g>
+    <rect x="186" y="190" width="70" height="42" rx="5" fill="#8cc63f"/><path d="M221 190v42M186 208h70" stroke="#fff" stroke-width="7"/>
+  </symbol>
+</defs>
+</svg>
+
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M5 50C24 48 32 36 40 24 47 12 60 7 74 13 62 15 57 22 60 31c3 12 16 18 35 19" fill="none" stroke="#1746b0" stroke-width="7" stroke-linecap="round"/></svg>Frésco Waves</a>
+    <nav aria-label="Main"><a href="#bundles">Event rentals</a><a href="#media">Music and video</a><a href="#answers">Questions</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#order">Book</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1>Event rentals, music and video production in Jamaica</h1>
+    <p>Frésco Waves Entertainment rents bounce houses, food machines, tables and chairs for birthdays, school, church and company events. We also film music videos and open mic sessions for artists.</p>
+    <div class="acts"><a class="btn" href="#bundles">Bundles from J$16,000 + delivery</a><a class="btn plain" href="#media">Videos from J$10,000</a></div>
+    <a class="ring" href="tel:+18768974001">Call or WhatsApp 876-897-4001</a>
+  </div>
+  <svg class="show" viewBox="0 0 1440 440" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A sound wave that becomes a string of lights over an event">
+    <defs>
+      <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#1746b0"/><stop offset="1" stop-color="#1746b0"/></linearGradient>
+      <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect y="392" width="1440" height="48" fill="url(#floor)"/>
+    <ellipse cx="1090" cy="300" rx="400" ry="230" fill="url(#glow)"/>
+    <g stroke="#6d8bbd" stroke-width="5" stroke-linecap="round"><path d="M770 110V396M1416 110V396"/></g>
+    <!-- microphone and speaker -->
+    <g><path d="M560 262V396M560 392l-38 8M560 392l38 8" stroke="#6d8bbd" stroke-width="5" stroke-linecap="round"/><rect x="538" y="176" width="44" height="80" rx="22" fill="#10264f"/><path d="M538 206h44M538 194h44M541 182h38" stroke="#6d8bbd" stroke-width="3"/><path d="M528 216v8a32 32 0 0 0 64 0v-8" fill="none" stroke="#6d8bbd" stroke-width="5"/></g>
+    <g><rect x="640" y="236" width="96" height="162" rx="8" fill="#10264f"/><circle cx="688" cy="342" r="36" fill="#1746b0" stroke="#a9c4f5" stroke-width="4"/><circle cx="688" cy="342" r="12" fill="#a9c4f5"/><circle cx="688" cy="272" r="18" fill="#1746b0" stroke="#a9c4f5" stroke-width="4"/></g>
+    <use href="#house" x="850" y="128" width="330" height="275"/>
+    <use href="#popcorn" x="1190" y="266" width="92" height="136"/>
+    <use href="#table" x="1270" y="332" width="130" height="66"/>
+    <use href="#chair" x="786" y="312" width="60" height="88"/>
+    <path id="line" fill="none" stroke="#1746b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="bulbs"></g>
+  </svg>
+</section>
+
+<nav class="moments" aria-label="What are you planning?"><div class="wrap"><b>What are you planning?</b>
+  <a href="#bundles" data-kind="Birthday">Birthday</a><a href="#bundles" data-kind="School event">School event</a><a href="#bundles" data-kind="Church event">Church event</a><a href="#bundles" data-kind="Corporate event">Company event</a><a href="#media" data-kind="Music or video project">Song or video</a></div></nav>
+
+<section class="band" id="bundles">
+  <div class="wrap">
+    <div class="arm"><svg aria-hidden="true"><use href="#logo"/></svg><p><b>Frésco Event & Party Rentals</b><a href="https://www.instagram.com/fresco_partyeventrentals/" target="_blank" rel="noopener">See our rentals on Instagram</a></p></div>
+    <h2>Event bundles</h2>
+    <p class="lead">One price per bundle. Delivery is extra. Add tables, chairs or anything else from the rental list below.</p>
+    <div class="bundles" id="bundleList"></div>
+    <p class="note">Prices are in Jamaican dollars. Delivery is not included and is quoted for your location.</p>
+  </div>
+</section>
+
+<section class="band pieces" id="pieces">
+  <div class="wrap">
+    <h2>Rent by the piece</h2>
+    <p class="lead">Choose what you need and Frésco will reply with a price.</p>
+    <div class="groups" id="pieceList"></div>
+  </div>
+</section>
+
+<section class="band sea media" id="media">
+  <div class="wrap">
+    <div class="top">
+      <div><h2>Music and video</h2><p class="lead">Sessions from the Frésco Waves Ent. YouTube channel, which has more than 250 videos.</p></div>
+      <a class="btn plain" href="https://www.youtube.com/@yoFr%C3%A9scoDem" target="_blank" rel="noopener">See the full channel</a>
+    </div>
+    <div class="videos" id="videoList"></div>
+    <div class="jobs" id="jobList"></div>
+    <p class="note">Prices are in Jamaican dollars. Conditions apply, and Frésco confirms the final price with you.</p>
+  </div>
+</section>
+
+<section class="band" id="answers">
+  <div class="wrap faq">
+    <h2>Before you book</h2>
+    <div>
+      <details open><summary>What does delivery cost?</summary><p>Delivery is not in the bundle price. Frésco quotes it for your location, so get that figure before you agree. Want to collect the items yourself? Ask if that is possible.</p></details>
+      <details><summary>How many hours do I get, and is there a deposit?</summary><p>Your booking message asks Frésco to confirm the hours, setup, deposit and how to pay. Wait for those answers before you commit.</p></details>
+      <details><summary>Can I add to a bundle?</summary><p>Yes. Add any table, chair, machine or decoration to your bundle. Frésco replies with the price for the extras.</p></details>
+      <details><summary>Who watches the children in the bounce house?</summary><p>Plan to have a responsible adult watching the whole time. Arrange this yourself unless Frésco agrees otherwise.</p></details>
+      <details><summary>What does a J$20,000 music video include?</summary><p>That is the starting price. Put your song and idea in the notes, and Frésco will tell you what it covers and the full price.</p></details>
+      <details><summary>When is my booking confirmed?</summary><p>Sending the message is only a request. Frésco will tell you what is needed to confirm your date.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band pieces" id="order">
+  <div class="wrap">
+    <h2>Your booking</h2>
+    <p class="lead">Fill this in and check it over. It then opens in WhatsApp as a message, ready for you to send.</p>
+    <div class="cols">
+      <form id="form">
+        <div class="full"><label for="name">Your name</label><input class="f" id="name" name="name" autocomplete="name" required maxlength="80" pattern=".*\S.*" title="Enter your name"></div>
+        <div><label for="date">Date</label><input class="f" id="date" name="date" type="date" required></div>
+        <div><label for="time">Start time <i>(optional)</i></label><input class="f" id="time" name="time" type="time"></div>
+        <div class="full"><label for="place">Location <i data-opt hidden>(optional)</i></label><input class="f" id="place" name="place" required maxlength="160" pattern=".*\S.*" title="Enter the address or area" placeholder="Address or area, and parish"></div>
+        <div class="full"><label for="kind">What is it for?</label><select id="kind" name="kind" required><option value="">Choose one</option><option>Birthday</option><option>School event</option><option>Church event</option><option>Family fun day</option><option>Corporate event</option><option>Music or video project</option><option>Something else</option></select></div>
+        <fieldset class="full" id="delivery"><legend>Delivery</legend>
+          <label class="pick"><input type="radio" name="delivery" id="d1" value="Yes, please quote delivery" checked>Quote me for delivery</label>
+          <label class="pick"><input type="radio" name="delivery" id="d2" value="I would like to ask about pickup">Ask about pickup</label>
+        </fieldset>
+        <div class="full"><label for="notes">Anything else? <i>(optional)</i></label><textarea id="notes" name="notes" maxlength="600" placeholder="Number of guests, theme colours, or a link to your song"></textarea></div>
+        <p class="err full" id="err" role="alert" hidden></p>
+        <button class="btn full">Check my booking</button>
+      </form>
+      <aside class="ticket sea" aria-label="Booking summary"><div id="ticket" aria-live="polite"></div></aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="sea">
+  <div class="wrap">
+    <div><h2>Call or WhatsApp</h2><a class="tel" href="tel:+18768974001">876-897-4001</a><a href="https://wa.me/18768974001" target="_blank" rel="noopener">Message Frésco on WhatsApp</a></div>
+    <div><h2>Follow</h2><a href="https://www.youtube.com/@yoFr%C3%A9scoDem" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/frescowaves/" target="_blank" rel="noopener">Instagram, music and video</a><a href="https://www.instagram.com/fresco_partyeventrentals/" target="_blank" rel="noopener">Instagram, event rentals</a><a href="https://www.tiktok.com/@frescowaves" target="_blank" rel="noopener">TikTok</a></div>
+    <div><h2>Listen</h2><a href="https://open.spotify.com/artist/1U7EqkD9BVOtrEG0UfCfdk" target="_blank" rel="noopener">Spotify</a><a href="https://music.apple.com/us/artist/fr%C3%A9sco-waves/1701139330" target="_blank" rel="noopener">Apple Music</a><a href="https://linktr.ee/frescowaves" target="_blank" rel="noopener">All productions</a></div>
+  </div>
+</footer>
+
+<div class="bar sea" id="bar" hidden><span id="barText"></span><a class="btn" href="#order">Finish booking</a></div>
+
+<dialog id="review" aria-labelledby="rt">
+  <h2 id="rt">Check your booking</h2>
+  <pre id="msg" tabindex="0"></pre>
+  <p>Press send inside WhatsApp to finish. This is a request. Frésco will tell you what is needed to confirm it.</p>
+  <div class="acts">
+    <a class="btn wa" id="send" target="_blank" rel="noopener">Open in WhatsApp</a>
+    <button class="btn plain" id="copy" type="button">Copy booking text</button>
+    <button class="btn plain" id="back" type="button">Change something</button>
+  </div>
+</dialog>
+
+<script>
+{
+// ---- Change prices, items and the phone number here ----
+const PHONE = '18768974001';
+const BUNDLES = [
+  {id:'b1', name:'Bundle 1', c:'#bfe2ee', price:16000, has:['1 bounce house','1 table','2 chairs'],
+   art:'<svg viewBox="-10 0 364 240" aria-hidden="true"><use href="#house" x="30" y="0" width="270" height="225"/><use href="#table" x="-4" y="164" width="140" height="70"/><use href="#chair" x="244" y="142" width="66" height="96"/><use href="#chair" x="282" y="146" width="66" height="96"/></svg>'},
+  {id:'b2', name:'Bundle 2', c:'#d6e8b0', price:21000, has:['1 bounce house','20 servings of popcorn','20 snow cones'],
+   art:'<svg viewBox="-6 0 446 240" aria-hidden="true"><use href="#house" x="72" y="0" width="276" height="230"/><use href="#popcorn" x="0" y="68" width="116" height="170"/><use href="#snow" x="300" y="68" width="129" height="170"/></svg>'},
+  {id:'b3', name:'Bundle 3', c:'#ffcfc2', price:28500, has:['1 bounce house','25 servings each of popcorn, cotton candy and snow cones','1 table and 2 chairs'],
+   art:'<svg viewBox="-6 0 576 240" aria-hidden="true"><use href="#house" x="142" y="0" width="276" height="230"/><use href="#popcorn" x="0" y="68" width="116" height="170"/><use href="#snow" x="94" y="82" width="118" height="156"/><use href="#candy" x="350" y="76" width="136" height="162"/><use href="#chair" x="456" y="140" width="66" height="96"/><use href="#chair" x="498" y="144" width="66" height="96"/></svg>'},
+];
+const PIECES = {
+  'Bounce houses and slides':[
+    {id:'house', name:'Bounce house', about:'15 × 15, multicolour'},
+    {id:'castle', name:'Castle bounce house', about:'Lilac'},
+    {id:'slide', name:'Rock climber and waterslide', about:'One unit'}],
+  'Tables and chairs':[
+    {id:'table', name:'Folding table', about:'White. Tap Add to choose how many'},
+    {id:'chair', name:'Folding chair', about:'White. Tap Add to choose how many'}],
+  'Food machines':[
+    {id:'popcorn', name:'Popcorn machine', about:'Also in bundles 2 and 3'},
+    {id:'snow', name:'Snow cone machine', about:'Also in bundles 2 and 3'},
+    {id:'candy', name:'Cotton candy machine', about:'Also in bundle 3'}],
+  'Decor and services':[
+    {id:'decor', name:'Balloons and decorations', about:'Put your colours in the notes'},
+    {id:'backdrop', name:'Birthday backdrop', about:'Put your theme in the notes'},
+    {id:'face', name:'Face painting', about:'Put the number of children in the notes'}],
+};
+// from:true means the price is a starting price
+const JOBS = [
+  {id:'mic', name:'Open mic video', price:10000, about:'Basic, edited from 2 angles', job:true},
+  {id:'mv', name:'Music video', price:20000, from:true, about:'Starting price. Send your song and idea, and Frésco will confirm the full price.', job:true},
+  {id:'cover', name:'Cover art', price:2500, about:'Artwork for your release', job:true},
+  {id:'waveform', name:'Cover art waveform animation', price:2500, about:'Your cover art, moving with the sound', job:true},
+];
+const VIDEOS = [
+  {id:'UTo4gRDLzZI', name:'Skyye, Christmas Time', kind:'Open mic session'},
+  {id:'E7fVlEdO0co', name:'Brian Morris, saxophone cover', kind:'Performance video'},
+  {id:'93e4G--eQIQ', name:'Clandistine, violin medley', kind:'Performance video'},
+];
+// ---------------------------------------------------------
+
+const $ = id => document.getElementById(id);
+const ALL = [...BUNDLES, ...Object.values(PIECES).flat(), ...JOBS];
+const money = n => 'J$' + n.toLocaleString('en-US');
+const form = $('form');
+const cart = {};
+const lines = () => ALL.filter(i => cart[i.id]).map(i => ({...i, n:cart[i.id]}));
+const lineText = i => i.price ? (i.from ? 'from ' : '') + money(i.price*i.n) : 'Quote';
+const totalText = () => {
+  const l = lines(), t = l.reduce((s,i) => s + (i.price||0)*i.n, 0);
+  return t ? (l.some(i => i.from) ? 'From ' : '') + money(t) + (l.some(i => !i.price) ? ' + quote' : '') : 'To be quoted';
+};
+// Music and video jobs on their own need no delivery, start time or location
+const jobsOnly = () => lines().length > 0 && lines().every(i => i.job);
+
+const total = () => jobsOnly() ? 'Total' : 'Total before delivery';
+
+const askLink = b => `https://wa.me/${PHONE}?text=${encodeURIComponent(`Hi Frésco, I'd like to ask about ${b.name} (${money(b.price)}).\nMy date:\nMy area:\nIs it free, how many hours do I get, and what is delivery?`)}`;
+
+// Draw the catalogue
+const ctl = i => `<div class="ctl" data-id="${i.id}"><button class="btn" type="button" data-add aria-label="Add ${i.name}">${i.has ? "Add " + i.name : "Add"}</button><div class="step" hidden><button type="button" data-less aria-label="One less ${i.name}">−</button><input type="number" inputmode="numeric" min="0" max="500" id="q-${i.id}" aria-label="How many: ${i.name}"><button type="button" data-more aria-label="One more ${i.name}">+</button></div></div>`;
+$('bundleList').innerHTML = BUNDLES.map(b => `<article class="bundle"><div class="stage" style="--c:${b.c}">${b.art}</div><h3>${b.name}</h3><p class="price">${money(b.price)}</p><p class="plus">+ delivery, quoted for your area</p><ul>${b.has.map(h=>`<li>${h}</li>`).join('')}</ul>${ctl(b)}<a class="ask" target="_blank" rel="noopener" href="${askLink(b)}">Ask about ${b.name} on WhatsApp</a></article>`).join('');
+$('pieceList').innerHTML = Object.entries(PIECES).map(([g,list]) => `<div class="group"><h3>${g}</h3>${list.map(i=>`<div class="row"><div class="pic"><svg viewBox="${$(i.id).getAttribute('viewBox')}" aria-hidden="true"><use href="#${i.id}"/></svg></div><div><b>${i.name}</b><span>${i.about}</span></div>${ctl(i)}</div>`).join('')}</div>`).join('');
+$('jobList').innerHTML = JOBS.map(i => `<div class="job"><h3>${i.name}</h3><p>${i.about}</p><p class="price">${i.from?'From ':''}${money(i.price)}</p>${ctl(i)}</div>`).join('');
+
+$('videoList').innerHTML = VIDEOS.map(v => `<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener" data-video="${v.id}" aria-label="Play ${v.name}"><span class="shot"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ffc93c"/><path d="M19 15l15 9-15 9z" fill="#10264f"/></svg></span>${v.name}<br><span style="color:var(--soft);font-weight:400">${v.kind}</span></a>`).join('');
+// Play in place; the plain link still works if this script does not
+$('videoList').addEventListener('click', e => {
+  const a = e.target.closest('[data-video]'); if(!a || e.ctrlKey || e.metaKey) return;
+  e.preventDefault();
+  const v = document.createElement('iframe');
+  v.src = `https://www.youtube-nocookie.com/embed/${a.dataset.video}?autoplay=1`;
+  v.title = a.getAttribute('aria-label').replace('Play ', ''); v.allow = 'autoplay; fullscreen; encrypted-media'; v.allowFullscreen = true;
+  const box = document.createElement('div'); box.append(v, v.title); a.replaceWith(box); v.focus();
+});
+
+// Hero line: sound wave, then the Frésco crest, then a string of lights
+let d = 'M0 150';
+for(let x = 6, k = 0; x <= 430; x += 6, k++){
+  const loud = Math.sin(Math.PI*x/436) * (.45 + .55*Math.abs(Math.sin(x/41)*Math.cos(x/17)));
+  d += `L${x} ${(150 + (k%2 ? -1 : 1)*loud*92).toFixed(1)}`;
+}
+d += 'L440 150C520 148 552 120 580 82 606 44 650 26 694 46 660 52 646 74 656 92 668 114 716 118 770 110';
+const ends = [770, 931, 1093, 1254, 1416];
+for(let k = 1; k < ends.length; k++){
+  const a = ends[k-1], b = ends[k];
+  d += `Q${(a+b)/2} 172 ${b} 110`;
+  for(const t of [.12,.31,.5,.69,.88]){
+    const x = a + (b-a)*t, y = 110 + 2*t*(1-t)*62;
+    $('bulbs').insertAdjacentHTML('beforeend', `<circle cx="${x}" cy="${y+10}" r="13" fill="#ffc93c" opacity=".3"/><circle cx="${x}" cy="${y+9}" r="6.5" fill="#f0a800"/>`);
+  }
+}
+$('line').setAttribute('d', d + 'L1440 116');
+
+// Phones get a closer crop of the hero picture
+const phone = matchMedia('(max-width:600px)');
+const crop = () => document.querySelector('.show').setAttribute('viewBox', phone.matches ? '505 0 915 440' : '0 0 1440 440');
+phone.addEventListener('change', crop); crop();
+
+// Keep the booking through a refresh of this tab
+let warned = false;
+const fail = t => { $('err').textContent = t; $('err').hidden = false; };
+function save(){
+  try { sessionStorage.setItem('fresco', JSON.stringify({cart, form:Object.fromEntries(new FormData(form))})); }
+  catch { if(!warned){ warned = true; fail('This browser is not saving your booking, so do not refresh the page.'); } }
+}
+
+function draw(){
+  for(const c of document.querySelectorAll('.ctl')){
+    const n = cart[c.dataset.id] || 0;
+    c.querySelector('[data-add]').hidden = n > 0;
+    c.querySelector('.step').hidden = !n;
+    c.querySelector('input').value = n || '';
+  }
+  const list = lines(), count = list.reduce((s,i) => s+i.n, 0), jobs = jobsOnly();
+  $('delivery').hidden = jobs;
+  $('place').required = !jobs;
+  for(const o of document.querySelectorAll('[data-opt]')) o.hidden = !jobs;
+  $('ticket').innerHTML = count
+    ? `<h3>${count} ${count===1?'item':'items'}</h3><ul>${list.map(i=>`<li><span>${i.n} × ${i.name}</span><span>${lineText(i)}</span><button type="button" data-drop="${i.id}" aria-label="Remove ${i.name}">×</button></li>`).join('')}</ul><div class="sum"><span>${total()}</span><b>${totalText()}</b></div>`
+    : '<h3>Nothing added yet</h3><p class="small">Choose a bundle, a rental or a music and video service to start.</p>';
+  $('barText').textContent = `${count} ${count===1?'item':'items'}, ${totalText()}`;
+  bar();
+}
+let orderSeen = false;
+const bar = () => $('bar').hidden = orderSeen || !lines().length;
+const watch = new IntersectionObserver(([e]) => { orderSeen = e.isIntersecting; bar(); });
+watch.observe($('order'));
+
+function set(id, n){
+  n = Math.max(0, Math.min(500, Math.floor(Number(n)) || 0));
+  if(n) cart[id] = n; else delete cart[id];
+  if(n) $('err').hidden = true;
+  draw(); save();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if(!b) return;
+  if(b.dataset.drop){ set(b.dataset.drop, 0); return; }
+  const c = b.closest('.ctl'); if(!c) return;
+  const id = c.dataset.id, n = cart[id] || 0;
+  if('add' in b.dataset){ set(id, 1); c.querySelector('[data-more]').focus({preventScroll:true}); }
+  if('more' in b.dataset) set(id, n+1);
+  if('less' in b.dataset){ set(id, n-1); if(n === 1) c.querySelector('[data-add]').focus({preventScroll:true}); }
+});
+document.addEventListener('change', e => {
+  const c = e.target.closest('.ctl'); if(c) set(c.dataset.id, e.target.value);
+});
+form.addEventListener('input', save);
+for(const a of document.querySelectorAll('[data-kind]')) a.addEventListener('click', () => { $('kind').value = a.dataset.kind; save(); });
+
+// The date cannot be in the past (local date, not UTC)
+const now = new Date();
+$('date').min = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-');
+
+function message(){
+  const f = Object.fromEntries(new FormData(form));
+  const when = new Date(f.date + 'T' + (f.time || '00:00')).toLocaleString('en-JM', {weekday:'long', day:'numeric', month:'long', year:'numeric', ...(f.time && {hour:'numeric', minute:'2-digit'})});
+  return ['Hi Frésco, I would like to make a booking.', '',
+    ...lines().map(i => `${i.n} × ${i.name}: ${i.price ? lineText(i) : 'please quote'}`),
+    `${total()}: ${totalText()}`, '',
+    `Name: ${f.name.trim()}`, `For: ${f.kind}`, `When: ${when}`,
+    ...(f.place.trim() ? [`Where: ${f.place.trim()}`] : []),
+    ...(jobsOnly() ? [] : [`Delivery: ${f.delivery}`]),
+    ...(f.notes.trim() ? [`Notes: ${f.notes.trim()}`] : []), '',
+    jobsOnly() ? 'Please confirm what is included, when it will be ready, the deposit and how to pay.' : 'Please confirm the rental hours, setup, delivery cost, deposit and how to pay.'].join('\n');
+}
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  if(!lines().length) return fail('Nothing added yet. Choose a bundle, a rental or a service first.');
+  const text = message();
+  $('msg').textContent = text;
+  $('send').href = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+  $('copy').textContent = 'Copy booking text';
+  $('review').showModal();
+});
+$('back').onclick = () => $('review').close();
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('msg').textContent); $('copy').textContent = 'Copied'; }
+  catch { getSelection().selectAllChildren($('msg')); $('copy').textContent = 'Text selected, now copy it'; }
+};
+
+try {
+  const old = JSON.parse(sessionStorage.getItem('fresco') || '{}');
+  for(const i of ALL){ const n = Math.floor(Number(old.cart?.[i.id])); if(n > 0) cart[i.id] = Math.min(n, 500); }
+  for(const [k,v] of Object.entries(old.form || {})) if(form.elements[k]) form.elements[k].value = v;
+} catch {} // unreadable draft: start with an empty booking
+draw();
+}
+</script>
+</body>
+</html>
